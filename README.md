@@ -21,10 +21,7 @@
   </a>
 </p>
 
-<div align="center">
-  <img src="https://komarev.com/ghpvc/?username=sujaysg&color=blueviolet&style=for-the-badge&label=Profile+Views" alt="Profile Views"/>
-  <img src="https://img.shields.io/github/followers/sujaysg?label=Followers&style=for-the-badge&color=blue" alt="Followers"/>
-</div>
+
 
 ---
 
