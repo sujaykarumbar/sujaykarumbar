@@ -32,8 +32,6 @@
 
 <img align="right" alt="Coding" width="400" src="https://raw.githubusercontent.com/devSouvik/devSouvik/master/gif3.gif">
 
-## 👨‍💻 About Me
-
 
 Hi, I'm **Sujay S G**, an aspiring **Artificial Intelligence & Data Science Engineer** with a strong passion for building intelligent systems that solve real-world problems. I enjoy leveraging **Machine Learning, Deep Learning, Data Analytics, and Generative AI** to transform complex data into meaningful insights and impactful solutions.
 
