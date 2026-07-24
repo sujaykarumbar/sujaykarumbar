@@ -32,17 +32,23 @@
 
 <img align="right" alt="Coding" width="400" src="https://raw.githubusercontent.com/devSouvik/devSouvik/master/gif3.gif">
 
-```python
-class DataScientist:
-    def __init__(self):
-        self.name = "Sujay S G"
-        self.role = "Data Science Student"
-        self.language_spoken = ["en_IN", "kn_IN", "hi_IN"]
-        self.location = "India 🇮🇳"
-        self.portfolio = "sujaykarkera.vercel.app"
-        
-    def say_hi(self):
-        print("Thanks for dropping by! Let's turn data into insights!")
+## 👨‍💻 About Me
 
-me = DataScientist()
-me.say_hi()
+
+Hi, I'm **Sujay S G**, an aspiring **Artificial Intelligence & Data Science Engineer** with a strong passion for building intelligent systems that solve real-world problems. I enjoy leveraging **Machine Learning, Deep Learning, Data Analytics, and Generative AI** to transform complex data into meaningful insights and impactful solutions.
+
+My interests span across **Computer Vision, Natural Language Processing, Large Language Models (LLMs), and Predictive Analytics**. I believe in continuous learning and regularly enhance my skills by developing hands-on projects, exploring emerging AI technologies, and contributing to innovative solutions.
+
+I am proficient in **Python, SQL, TensorFlow, PyTorch, Scikit-learn, Pandas, NumPy, Power BI, and Git**, with experience in developing end-to-end AI and data-driven applications. My goal is to build scalable, intelligent products that create measurable value for businesses and society.
+
+Outside of coding, I enjoy exploring new technologies, participating in hackathons, collaborating on open-source projects, and sharing knowledge with the developer community.
+
+### 🚀 What I'm Currently Focused On
+
+- 🤖 Building AI-powered applications and Machine Learning solutions
+- 🧠 Exploring Large Language Models (LLMs), RAG, and AI Agents
+- 📊 Developing data-driven dashboards and predictive analytics models
+- ☁️ Learning MLOps, Cloud Computing, and scalable AI deployment
+- 🌱 Continuously improving my problem-solving and software engineering skills
+
+> **"Transforming data into intelligent solutions through innovation, curiosity, and continuous learning."**
