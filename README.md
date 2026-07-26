@@ -30,7 +30,7 @@
 <img align="right" alt="Coding" width="400" src="https://raw.githubusercontent.com/devSouvik/devSouvik/master/gif3.gif">
 
 
-Hi, I'm **Sujay S G**, an aspiring **Artificial Intelligence & Data Science Engineer** with a strong passion for building intelligent systems that solve real-world problems. I enjoy leveraging **Machine Learning, Deep Learning, Data Analytics, and Generative AI** to transform complex data into meaningful insights and impactful solutions.
+Hi, I'm **Sujay S G**, an aspiring ** Data Science Engineer** with a strong passion for building intelligent systems that solve real-world problems. I enjoy leveraging **Machine Learning, Deep Learning, Data Analytics, and Generative AI** to transform complex data into meaningful insights and impactful solutions.
 
 My interests span across **Computer Vision, Natural Language Processing, Large Language Models (LLMs), and Predictive Analytics**. I believe in continuous learning and regularly enhance my skills by developing hands-on projects, exploring emerging AI technologies, and contributing to innovative solutions.
 
